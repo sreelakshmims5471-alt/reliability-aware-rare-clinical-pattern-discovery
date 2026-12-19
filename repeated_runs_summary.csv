@@ -1,0 +1,5 @@
+method,n_rules,distinct_patterns,median_lift,%_replicated_on_test,%_distinct_replicated_on_test,%_readmitted_test_covered
+Frequent (FP-Growth),0.00 ± 0.00,nan ± nan,nan ± nan,nan ± nan,nan ± nan,nan ± nan
+Naive rare rules,3078.60 ± 188.73,1806.00 ± 132.61,1.72 ± 0.01,67.57 ± 3.41,59.57 ± 3.91,90.19 ± 1.11
+Reliability-aware (all passed),327.80 ± 28.29,294.80 ± 26.71,1.75 ± 0.03,49.11 ± 4.75,47.16 ± 4.48,84.95 ± 1.49
+Reliability-aware (Reliable tier),104.60 ± 19.32,92.20 ± 14.11,2.04 ± 0.08,74.68 ± 4.14,74.07 ± 4.23,55.34 ± 2.55

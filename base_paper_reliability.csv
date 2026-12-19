@@ -1,0 +1,6 @@
+check,rules,% of rules
+Rules found (base-paper method),658,100.0
+Supported by < 10 patients,260,39.5
+Survive FDR correction (q < 0.05),65,9.9
+Stable in >= 80% of bootstraps,300,45.6
+Survive FDR AND stable,65,9.9

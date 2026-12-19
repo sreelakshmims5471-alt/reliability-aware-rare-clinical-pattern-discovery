@@ -1,0 +1,5 @@
+method,n_rules,distinct_patterns,median_support,median_lift,max_lift,%_replicated_on_test,%_distinct_patterns_replicated_on_test,%_stable,%_readmitted_test_patients_covered
+Frequent (FP-Growth),0,,,,,,,,
+Naive rare rules,3010,1715.0,0.001,1.717,5.906,70.199,64.723,59.9,88.123
+Reliability-aware rare (all passed),313,273.0,0.001,1.766,5.906,50.799,47.619,69.01,82.609
+Reliability-aware rare (Reliable tier),94,78.0,0.002,2.018,5.906,77.66,74.359,100.0,55.832
